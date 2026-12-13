@@ -1,0 +1,15 @@
+# Build outputs
+.pio/
+build/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+secrets.h
